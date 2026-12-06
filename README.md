@@ -16,7 +16,7 @@ Building dependable software for healthcare and enterprise systems—from high-v
 <table>
   <tr>
     <td width="28%"><strong>Senior Software Engineer</strong><br>Gainwell Technologies<br><sub>Milwaukee, WI · Jun 2024–Present</sub></td>
-    <td>Develop and support Medicaid claims processing systems with <strong>C, Unix/Linux, shell, Oracle SQL/PLSQL, Perl, and Azure DevOps</strong>. Contribute to legacy modernization, HIPAA-compliant operations, CI/CD, and on-call incident response.<br><br>⚡ Reduced batch job failures by <strong>40%</strong> through monitoring and recovery automation.<br>🔎 Improved debugging efficiency by <strong>30%</strong> with automated log parsing and reporting.<br>📈 Improved Oracle database performance by <strong>40%</strong> through query optimization.</td>
+    <td>Develop and support Medicaid claims processing systems with <strong>C, Unix/Linux, shell, Oracle SQL/PLSQL, Perl, and Azure DevOps</strong>. Contribute to legacy modernization, HIPAA-compliant operations, CI/CD, and on-call incident response.<br><br>⚡ Improved the execution time of long-running scheduled jobs through performance and workflow optimizations.<br>🤖 Automated recurring manual work, replacing daily tasks that took about an hour and a weekly process that took about two hours.<br>🧠 Use AI tools to support development workflows, including coding, troubleshooting, and technical research.<br>📚 Created end-to-end TPL process documentation to help teammates understand the application and its workflows.<br>✅ Automated job monitoring and recovery, reducing job failures by <strong>40%</strong>; built Perl and shell log automation that improved debugging efficiency by <strong>30%</strong>.<br>📈 Improved Oracle database performance by <strong>40%</strong> through query optimization.</td>
   </tr>
   <tr>
     <td><strong>Senior Software Engineer</strong><br>Prolifics<br><sub>India · May 2019–Dec 2021</sub></td>
@@ -71,7 +71,7 @@ Building dependable software for healthcare and enterprise systems—from high-v
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Unix%20%2F%20Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**Practices:** Agile · SAFe · SDLC · CI/CD · HIPAA-aware healthcare software · Test automation · Microservices
+**Practices:** Agile · SAFe · SDLC · CI/CD · HIPAA-aware healthcare software · Test automation · Microservices · AI-assisted development
 
 ## 🎓 Education & Certifications
 
